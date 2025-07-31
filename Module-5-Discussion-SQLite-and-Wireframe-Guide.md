@@ -1,11 +1,17 @@
 I believe that app development brings together design, user experience, and backend architecture, with databases being the foundation that ties everything together. The Android Jetpack framework highlights the “who, what, when, where, how, and why” of app design in a way that keeps the user at the center.
 
 Who: Developers and designers work together to create scalable, user-focused apps. End users depend on smooth data handling for a seamless experience.
+
 What: Jetpack gives you tools like ViewModel, LiveData, and Room, which make apps a lot easier to maintain and use with databases efficiently.
+
 When: These concepts are most important during the early design and development phases when the database structure and user interface are being planned.
+
 Where: Databases drive features that require persistent data, such as user profiles, settings, or messages. SQLite and cloud-based solutions makes sure that the app can handle both local and remote storage.
+
 How: Patterns like Model-View-ViewModel combined with Room ORM helps maintain a clean separation between the UI and data, making sure that there is efficient and organized data flow.
+
 Why: An organized database is key for keeping data secure, maintaining performance, and making sure that the app can scale as the user base grows.
+
 
 Importance of Understanding Databases in App Design
 
